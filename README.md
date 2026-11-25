@@ -15,8 +15,22 @@
 - **Ball physics.** Drag and lift from ball speed and spin, spin decay, air density, wind; bounce and roll for every surface and slope; trees that catch the ball. Checked against published launch monitor averages.
 - **A course generator.** Roll a new course in seconds: 1 to 18 holes, par and length for each, parkland, mountains, desert or coast, little or much water, the kinds of trees. With a scorecard, stroke index and an estimated course rating and slope.
 - **A course editor.** Plant trees, bushes, reeds, cacti and rocks, paint the ground, raise and flatten terrain, move tees, doglegs and pins, and place houses and a clubhouse in several colours.
-- **Ways to play.** Stroke play, Stableford, target games, short game practice and nearest to the pin. A TV-style camera with tracer, shot data after every shot, a mini map, and rounds you can finish later.
+- **Ways to play.** Endless Golf, stroke play, Stableford, target games, short game practice and nearest to the pin. A TV-style camera with tracer, shot data after every shot, a mini map, and rounds you can finish later.
 - **Keyboard or launch monitor.** Play with the keyboard out of the box. Launch monitors are to be connected through official interfaces.
+
+## New: Endless Golf
+
+Endless Golf is the new main mode. Every hole lies on its own island in the sea, and after each hole the next island is waiting. You start with three balls and play on until they are gone:
+
+- **Net birdie or better:** one ball more (1UP).
+- **Net par:** you keep your balls.
+- **Net bogey or worse:** one ball is lost.
+
+Your handicap counts for the balls, so every player has a fair chance. Points come from the gross score, from par up to the hole-in-one, with bonuses for fairways hit, greens in regulation, up and downs, sand saves and a good score in heavy rain. The wind grows from hole to hole, and playing with the keyboard the greens get faster and the gimmes shorter. Play until your balls are gone and beat the high score.
+
+https://github.com/user-attachments/assets/da36188f-6510-4568-81b7-9a8068392200
+
+*The video shows a game played with the space bar.*
 
 ## Video
 
@@ -62,7 +76,7 @@ Map data © OpenStreetMap contributors (ODbL 1.0). Terrain and trees © GeoBasis
 
 ## Auf Deutsch
 
-Ludo Golf Simulator ist ein Golfsimulator für den Mac und für Windows, zurzeit in einer privaten Testphase. Der Quellcode ist nicht öffentlich; ob und unter welcher Lizenz er geöffnet wird, ist noch nicht entschieden.
+Ludo Golf Simulator ist ein Golfsimulator für den Mac und für Windows, zurzeit in einer privaten Testphase. Der Quellcode ist nicht öffentlich; ob und unter welcher Lizenz er geöffnet wird, ist noch nicht entschieden. Neu ist der Modus Endless Golf: Jede Bahn liegt auf einer eigenen Insel im Meer, gespielt wird, bis die Bälle weg sind, und es geht um den Highscore.
 
 ---
 

@@ -4,7 +4,7 @@
 
 > **Status:** private beta, version 0.9.13 (December 2026). The source code is not public. Whether and under which license it will be opened has not been decided yet. This page shows what the simulator can do.
 
-<p align="center"><img src="images/hero.jpg" alt="First tee of a Japanese-style course: a temple, stone lanterns and cherry trees in bloom, mountains in the haze"></p>
+<p align="center"><img src="images/hero.jpg" alt="Out of a greenside bunker, the clubhouse behind the green"></p>
 
 ## Highlights
 
